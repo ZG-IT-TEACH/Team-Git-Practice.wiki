@@ -16,8 +16,16 @@
 ***
 1. 使用 cd 切换工作目录。
 2. 使用 pwd 查看当前目录。
-3. 进入 vim 之后，键入 Esc 之后再次键入 ZZ 来推出编辑模式。当然 WQ 也可以保存后退出。
+3. 进入 vim 之后，键入 Esc 之后再次按住 shift 并键入 ZZ 来推出编辑模式。当然 WQ 也可以保存后退出。
 4. 向远程库提交时一定要注意提交时所在的目录，并确定不为空。
+# Git鼓励大量使用分支
+***
+1. 查看分支：git branch.
+2. 创建分支：git branch "name".
+3. 切换分支：git checkout "name".
+4. 创建+切换到此分支：git checkout -b "name".
+5. 合并某分支到当前分支：git merge "name".
+6. 删除分支：git branch -d "name".
 
 
 
